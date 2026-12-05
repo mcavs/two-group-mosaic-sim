@@ -64,10 +64,15 @@ plot_mosaic_grid_all_n <- function(df_sub, metric = "type1_err", title_text = ""
   m <- max(df_sub$alpha_idx)
   mid <- (m + 1) / 2
   
-  df_sub$n_label <- factor(
-    paste0("n = ", format(df_sub$n, big.mark = ",", trim = TRUE)),
-    levels = paste0("n = ", format(sort(unique(df_sub$n)), big.mark = ",", trim = TRUE))
-  )
+  # Facet label: "n = 30" (per group); for unbalanced designs (n1, n2 columns)
+  # "N = 30 (10 + 20)" so the total N is not mistaken for a per-group n
+  fmt <- function(v) format(v, big.mark = ",", trim = TRUE)
+  lab <- if (all(c("n1", "n2") %in% names(df_sub))) {
+    sprintf("N = %s (%s + %s)", fmt(df_sub$n), fmt(df_sub$n1), fmt(df_sub$n2))
+  } else {
+    paste0("n = ", fmt(df_sub$n))
+  }
+  df_sub$n_label <- factor(lab, levels = unique(lab[order(df_sub$n)]))
   
   alpha_breaks <- c(1, 7, mid, 19, m)
   alpha_labels <- c("0", "0.25", "0.50", "0.75", "1")
