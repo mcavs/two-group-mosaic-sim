@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+# R
+.Rhistory
+.RData
+.Rproj.user/
+# Simulation checkpoints and scratch outputs
+checkpoints*/
+*_test.rds
+*_test.csv
+results/simulation_metadata_test.txt
+*.log
+# Uncompressed hetero CSV (>100 MB, GitHub limit); the .csv.gz is tracked
+results/csv/results_mosaic_unbalanced_hetero.csv

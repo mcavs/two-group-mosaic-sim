@@ -1,0 +1,34 @@
+=== ADEMP Mosaic Simulation Metadata ===
+Started : 2026-12-01 18:52:28 
+Finished: 2026-12-02 18:31:53 
+TEST_MODE: FALSE 
+MOSAIC_M: 25 
+B_REPS: 1000 
+N_CORES: 7 
+RNGkind: L'Ecuyer-CMRG, Inversion, Rejection 
+
+R version 4.3.0 (2023-04-21)
+Platform: aarch64-apple-darwin20 (64-bit)
+Running under: macOS 26.1
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.3-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.3-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.11.0
+
+Random number generation:
+ RNG:     L'Ecuyer-CMRG 
+ Normal:  Inversion 
+ Sample:  Rejection 
+ 
+locale:
+[1] tr_TR.UTF-8/tr_TR.UTF-8/tr_TR.UTF-8/C/tr_TR.UTF-8/tr_TR.UTF-8
+
+time zone: Europe/Istanbul
+tzcode source: internal
+
+attached base packages:
+[1] parallel  stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.3.0
