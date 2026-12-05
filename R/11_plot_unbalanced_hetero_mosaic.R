@@ -11,7 +11,7 @@ df <- readRDS("results/rds/results_mosaic_unbalanced_hetero.rds")
 method_labels <- c(student = "Student t", welch = "Welch t", gunver_log_t = "Gunver Log-t",
                    yuen = "Yuen", log_yuen = "Log-Yuen", wilcoxon = "Wilcoxon")
 df$method <- factor(df$method, levels = names(method_labels), labels = method_labels)
-df$n <- df$N_total
+df$n <- df$N_total / 2  # label as per-group n (matches balanced design: N = 30 -> n = 15)
 
 combos <- unique(df[, c("samp_ratio", "var_ratio", "pairing")])
 for (i in seq_len(nrow(combos))) {

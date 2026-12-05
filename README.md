@@ -10,8 +10,8 @@ kurtosis p ∈ [1, 50]), following the ADEMP framework.
 | # | Design | Sample sizes | Simulation | Figures |
 |---|---|---|---|---|
 | 1 | Balanced, equal variances | n = 15, 30, 100, 500, 5 000, 50 000 | `R/03_run_ademp_mosaic_sim.R` | `R/05_generate_mosaic_report.R` |
-| 2 | Unbalanced (1:2, 1:3, 1:4), equal variances | N = 30, 60, 200, 1 000, 10 000 | `R/08_run_unbalanced_sim.R` | `R/10_plot_unbalanced_mosaic.R` |
-| 3 | Unbalanced × heterogeneous variances (1:2, 1:3, 1:4; direct / inverse) | N = 30, 60, 200, 1 000, 10 000 | `R/09_run_unbalanced_hetero_sim.R` | `R/11_plot_unbalanced_hetero_mosaic.R` |
+| 2 | Unbalanced (1:2, 1:3, 1:4), equal variances | n = 15, 30, 100, 500, 5 000 (total N = 2n) | `R/08_run_unbalanced_sim.R` | `R/10_plot_unbalanced_mosaic.R` |
+| 3 | Unbalanced × heterogeneous variances (1:2, 1:3, 1:4; direct / inverse) | n = 15, 30, 100, 500, 5 000 (total N = 2n) | `R/09_run_unbalanced_hetero_sim.R` | `R/11_plot_unbalanced_hetero_mosaic.R` |
 | 4 | Paired samples, Gaussian copula (ρ = 0.2, 0.5, 0.8) | n = 15, 30, 100, 500, 5 000 | `R/12_run_paired_sim.R` | `R/13_plot_paired_mosaic.R` |
 | 5 | Validation checks | n = 30 (B = 10 000); n₁ = 20, n₂ = 80, sd 1:3 | `R/06_test_b10000_n30.R`, `R/07_test_unbalanced_hetero.R` | (same scripts) |
 

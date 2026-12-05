@@ -18,8 +18,8 @@ method_labels <- c(
 )
 df$method <- factor(df$method, levels = names(method_labels), labels = method_labels)
 
-# Reuse plot_mosaic_grid_all_n by mapping N_total -> n
-df$n <- df$N_total
+# Reuse plot_mosaic_grid_all_n by mapping N_total / 2 -> n
+df$n <- df$N_total / 2  # label as per-group n (matches balanced design: N = 30 -> n = 15)
 
 for (r_name in unique(df$ratio)) {
   r_tag <- gsub(":", "_", r_name)
